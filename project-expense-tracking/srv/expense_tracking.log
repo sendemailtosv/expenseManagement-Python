@@ -1,0 +1,235 @@
+2025-09-12 09:05:21,210 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 09:11:35,749 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 12:59:54,354 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 14:42:20,929 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 15:13:12,795 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 15:14:37,264 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 15:17:05,651 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 15:17:11,641 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-02
+2025-09-12 15:17:14,005 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-03
+2025-09-12 15:17:17,087 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-05
+2025-09-12 15:17:22,229 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-06
+2025-09-12 15:17:26,766 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-07
+2025-09-12 15:34:27,717 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-07
+2025-09-12 15:34:27,759 - db_helper_expenses - INFO - delete_expense_for_Date is called with expense date: 2024-08-07
+2025-09-12 15:34:27,769 - db_helper_expenses - INFO - insert_expense is called with expense date: 2024-08-07,amount: 20.0,category: Shopping,notes: Bought coconut
+2025-09-12 15:34:27,783 - db_helper_expenses - INFO - insert_expense is called with expense date: 2024-08-07,amount: 400.0,category: Food,notes: Bought chicken
+2025-09-12 15:34:27,797 - db_helper_expenses - INFO - insert_expense is called with expense date: 2024-08-07,amount: 250.0,category: Entertainment,notes: watch movie
+2025-09-12 15:34:58,073 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-07
+2025-09-12 15:35:14,339 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 15:35:23,407 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-07
+2025-09-12 15:35:25,484 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-07
+2025-09-12 15:36:05,334 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-07
+2025-09-12 15:36:05,374 - db_helper_expenses - INFO - delete_expense_for_Date is called with expense date: 2024-08-07
+2025-09-12 15:36:05,390 - db_helper_expenses - INFO - insert_expense is called with expense date: 2024-08-07,amount: 20.0,category: Shopping,notes: Bought coconut
+2025-09-12 15:36:05,404 - db_helper_expenses - INFO - insert_expense is called with expense date: 2024-08-07,amount: 400.0,category: Food,notes: Bought chicken
+2025-09-12 15:36:05,419 - db_helper_expenses - INFO - insert_expense is called with expense date: 2024-08-07,amount: 250.0,category: Entertainment,notes: watch movie
+2025-09-12 15:36:05,432 - db_helper_expenses - INFO - insert_expense is called with expense date: 2024-08-07,amount: 50.0,category: Food,notes: have Breakfast
+2025-09-12 15:37:36,273 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-07
+2025-09-12 15:38:24,061 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-08
+2025-09-12 15:38:58,480 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-08
+2025-09-12 15:38:58,516 - db_helper_expenses - INFO - delete_expense_for_Date is called with expense date: 2024-08-08
+2025-09-12 15:38:58,526 - db_helper_expenses - INFO - insert_expense is called with expense date: 2024-08-08,amount: 2000.0,category: Shopping,notes: Bought dress
+2025-09-12 15:38:58,539 - db_helper_expenses - INFO - insert_expense is called with expense date: 2024-08-08,amount: 1000.0,category: Entertainment,notes: watched movie
+2025-09-12 15:38:58,552 - db_helper_expenses - INFO - insert_expense is called with expense date: 2024-08-08,amount: 50.0,category: Food,notes: have Breakfast
+2025-09-12 15:39:18,636 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 15:39:22,139 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-08
+2025-09-12 18:31:26,798 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-08
+2025-09-12 18:37:22,007 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-09
+2025-09-12 18:44:59,737 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-09
+2025-09-12 19:34:59,903 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-08
+2025-09-12 19:35:06,427 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-08
+2025-09-12 19:36:23,183 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-08
+2025-09-12 19:36:28,144 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 19:36:30,320 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 19:37:43,822 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 19:38:05,348 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 19:38:06,553 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 19:38:08,845 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 19:38:10,989 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-12 19:39:26,968 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:33:41,948 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:33:44,249 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:36:26,523 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:36:36,307 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:37:05,708 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-09
+2025-09-13 13:40:24,854 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:40:24,900 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-01
+2025-09-13 13:40:58,459 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:40:59,454 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:40:59,488 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-07
+2025-09-13 13:47:43,983 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:47:49,593 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:47:50,591 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:47:50,630 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-10
+2025-09-13 13:49:58,335 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:50:00,137 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:50:00,175 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-10
+2025-09-13 13:50:35,318 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:50:36,319 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:50:36,364 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-10
+2025-09-13 13:53:30,010 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:53:31,076 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:53:31,116 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-10
+2025-09-13 13:54:13,756 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:54:14,856 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:54:14,900 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-10
+2025-09-13 13:55:35,403 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:55:36,709 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:55:36,750 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-10
+2025-09-13 13:58:56,930 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:58:58,341 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:58:58,379 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-10
+2025-09-13 13:59:29,988 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:59:31,244 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 13:59:31,287 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-10
+2025-09-13 14:00:54,025 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-07
+2025-09-13 14:00:59,798 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-07-10
+2025-09-13 14:01:02,946 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-07-17
+2025-09-13 14:01:05,683 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-07-24
+2025-09-13 14:01:08,353 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-07-12
+2025-09-13 16:58:42,293 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-07-12
+2025-09-13 16:59:11,140 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 17:00:11,158 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 17:00:11,201 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-01
+2025-09-13 17:01:32,556 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 17:02:02,483 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 17:02:08,808 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 17:02:08,847 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-01
+2025-09-13 17:02:14,169 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-13 17:02:14,217 - db_helper_expenses - INFO - fetch_expense_summary is called with start date: 2024-08-01,end date: 2024-08-01
+2025-09-14 12:51:44,271 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:51:48,603 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:51:49,633 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:51:51,366 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:51:52,738 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:51:54,740 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:51:55,302 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:51:56,214 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:51:56,742 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:51:57,193 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:51:57,688 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:51:58,658 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:52:03,959 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:52:04,585 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:52:07,679 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:52:08,621 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:52:13,889 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 12:52:15,802 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-14 13:16:19,763 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: year='2024'
+2025-09-14 13:19:22,063 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-14 13:22:41,761 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-14 13:28:28,217 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-14 13:29:08,819 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-14 13:29:59,613 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-14 13:33:47,715 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-14 13:37:15,477 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 10:48:21,698 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 10:54:33,432 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 10:56:39,773 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 11:01:50,985 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 11:02:14,666 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 11:03:25,204 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 11:06:47,049 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 11:07:14,929 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 11:10:41,499 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 17:10:15,148 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:10:18,607 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:10:18,651 - db_helper_expenses - INFO - fetch_expense_summary_by_category is called with start date: 2024-08-01,end date: 2024-08-01
+2025-09-15 17:10:30,663 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:10:30,703 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:12:46,272 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 17:12:53,840 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:12:59,584 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 17:18:48,973 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:18:49,012 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:18:54,960 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:18:58,395 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:18:58,435 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:20:00,155 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:20:01,477 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:20:01,520 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:21:35,481 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:21:36,831 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:21:36,871 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:23:11,456 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:23:11,498 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:23:17,990 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:23:18,032 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:23:40,057 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:23:40,097 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:23:42,051 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:23:42,090 - db_helper_expenses - INFO - fetch_expense_summary_by_category is called with start date: 2024-08-01,end date: 2024-08-01
+2025-09-15 17:23:48,293 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:23:48,328 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:24:43,776 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:24:44,872 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:24:44,911 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:25:04,100 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:25:04,986 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:25:05,026 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:25:19,553 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:25:20,639 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:25:22,306 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:25:23,538 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:25:23,574 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 17:25:52,781 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:25:54,665 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:25:54,706 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 17:26:58,648 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:26:59,831 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:26:59,867 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 17:28:44,723 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:28:45,677 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-15 17:28:45,715 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-15 17:30:37,817 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-01
+2025-09-15 17:31:10,322 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-01
+2025-09-15 17:31:10,363 - db_helper_expenses - INFO - delete_expense_for_Date is called with expense date: 2025-08-01
+2025-09-15 17:31:10,375 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-01,amount: 3000.0,category: Shopping,notes: dress
+2025-09-15 17:31:10,395 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-01,amount: 200.0,category: Food,notes: eat Parota
+2025-09-15 17:31:13,754 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-14
+2025-09-15 17:31:23,412 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-13
+2025-09-15 17:31:26,873 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-13
+2025-09-15 17:31:26,906 - db_helper_expenses - INFO - delete_expense_for_Date is called with expense date: 2025-08-13
+2025-09-15 17:31:26,914 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-13,amount: 3000.0,category: Shopping,notes: dress
+2025-09-15 17:31:26,927 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-13,amount: 200.0,category: Food,notes: eat Parota
+2025-09-15 17:31:30,105 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-19
+2025-09-15 17:31:33,435 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-19
+2025-09-15 17:31:33,469 - db_helper_expenses - INFO - delete_expense_for_Date is called with expense date: 2025-08-19
+2025-09-15 17:31:33,477 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-19,amount: 3000.0,category: Shopping,notes: dress
+2025-09-15 17:31:33,491 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-19,amount: 200.0,category: Food,notes: eat Parota
+2025-09-15 17:31:42,496 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-19
+2025-09-15 17:31:42,533 - db_helper_expenses - INFO - delete_expense_for_Date is called with expense date: 2025-08-19
+2025-09-15 17:31:42,548 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-19,amount: 3000.0,category: Shopping,notes: dress
+2025-09-15 17:31:42,563 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-19,amount: 200.0,category: Food,notes: eat Parota
+2025-09-15 17:31:52,349 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-19
+2025-09-15 17:31:52,382 - db_helper_expenses - INFO - delete_expense_for_Date is called with expense date: 2025-08-19
+2025-09-15 17:31:52,396 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-19,amount: 2999.0,category: Shopping,notes: dress
+2025-09-15 17:31:52,409 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-19,amount: 201.0,category: Food,notes: eat Parota
+2025-09-15 17:32:01,174 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-19
+2025-09-15 17:32:01,214 - db_helper_expenses - INFO - delete_expense_for_Date is called with expense date: 2025-08-19
+2025-09-15 17:32:01,230 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-19,amount: 2999.0,category: Shopping,notes: dress
+2025-09-15 17:32:01,242 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-19,amount: 201.0,category: Food,notes: eat Parota
+2025-09-15 17:32:18,077 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-19
+2025-09-15 17:32:18,121 - db_helper_expenses - INFO - delete_expense_for_Date is called with expense date: 2025-08-19
+2025-09-15 17:32:18,139 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-19,amount: 2999.0,category: Shopping,notes: dress
+2025-09-15 17:32:18,153 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-19,amount: 201.0,category: Food,notes: eat Parota
+2025-09-15 17:32:18,165 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-08-19,amount: 500.0,category: Entertainment,notes: watch movie
+2025-09-15 17:32:20,851 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-19
+2025-09-15 17:32:21,361 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-19
+2025-09-15 17:32:22,196 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-19
+2025-09-15 17:32:22,232 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-15 17:32:41,100 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-18
+2025-09-15 17:32:49,939 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-08-19
+2025-09-15 17:32:56,716 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-06-17
+2025-09-15 17:33:35,219 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-06-17
+2025-09-15 17:33:35,251 - db_helper_expenses - INFO - delete_expense_for_Date is called with expense date: 2025-06-17
+2025-09-15 17:33:35,261 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-06-17,amount: 2000.0,category: Shopping,notes: bought dress and groceries
+2025-09-15 17:33:35,277 - db_helper_expenses - INFO - insert_expense is called with expense date: 2025-06-17,amount: 300.0,category: Entertainment,notes: watch movie
+2025-09-15 17:33:38,601 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2025-06-17
+2025-09-15 17:33:38,643 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-16 07:30:22,369 - db_helper_expenses - INFO - fetch_expenses_for_date is called with expense date: 2024-08-01
+2025-09-16 07:30:22,409 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
+2025-09-16 12:07:22,211 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-16 12:07:29,372 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2024
+2025-09-16 12:07:38,167 - db_helper_expenses - INFO - fetch_expense_summary_by_month is called for an year: 2025
